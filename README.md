@@ -41,13 +41,13 @@ I'm a Full Stack Developer from Delhi, India, passionate about crafting beautifu
       <br>MySql
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.15.1/icons/redux/redux-original.svg" width="48" height="48" alt="Redux" />
-      <br>Redux
+      <img src="https://images.icon-icons.com/2699/PNG/512/python_logo_icon_168886.png" width="48" height="48" alt="Redux" />
+      <br>Python
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="48" height="48" alt="TailwindCSS" />
+      <img src="https://pbs.twimg.com/profile_images/1730334391501488129/G0R0sjHH_400x400.jpg" width="48" height="48" alt="TailwindCSS" />
       <br>TailwindCSS
     </td>
      <td align="center" width="96">
